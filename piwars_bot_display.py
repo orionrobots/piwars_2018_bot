@@ -9,7 +9,7 @@ import math
 #    Mode indication and selection - the menu system.
 #    Debug - what the motors and sensors should be doing.
 #    Error - any problems encountered.
-#  In the console - this can translate to printing. The mode implementations may as well 
+#  In the console - this     can translate to printing. The mode implementations may as well 
 #  send values to this - they can then be used for mode display with a degree - as bars or colours.
 
 class LedsPhysical:
